@@ -1,0 +1,5 @@
+Here’s a broken HTML/CSS snippet for a pricing card. Please:
+1. Fix all layout issues and incorrect tags.
+2. Refactor the styles into a reusable component (e.g., .pricing-card).
+3. Make it responsive and modern.
+4. Ensure buttons are interactive and styled properly.

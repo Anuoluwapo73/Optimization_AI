@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Card Component</title>
+  <style>
+    .pricing-card {
+      max-width: 320px;
+      margin: 20px auto;
+      background-color: #fff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .pricing-card .title {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .pricing-card .price {
+      font-size: 20px;
+      color: green;
+      margin-bottom: 16px;
+    }
+
+    .pricing-card .features {
+      list-style: none;
+      padding-left: 0;
+      margin: 0 0 16px 0;
+    }
+
+    .pricing-card .features li {
+      padding: 6px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .pricing-card .btn {
+      background: blue;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s;
+    }
+
+    .pricing-card .btn:hover {
+      background: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Reusable Pricing Card Component -->
+  <div class="pricing-card">
+    <h2 class="title">Basic Plan</h2>
+    <p class="price">$9.99 / month</p>
+    <ul class="features">
+      <li>1 GB Storage</li>
+      <li>Basic Support</li>
+      <li>All Core Features</li>
+    </ul>
+    <button class="btn">Start Trial</button>
+  </div>
+
+  <div class="pricing-card">
+    <h2 class="title">Pro Plan</h2>
+    <p class="price">$19.99 / month</p>
+    <ul class="features">
+      <li>10 GB Storage</li>
+      <li>Priority Support</li>
+      <li>Advanced Features</li>
+    </ul>
+    <button class="btn">Start Trial</button>
+  </div>
+
+</body>
+</html>
